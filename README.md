@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/lakshr2004/Sql/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/lakshr2004/Sql/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/lakshr2004/Sql/tree/master/0242-valid-anagram) |
+| [1189-maximum-number-of-balloons](https://github.com/lakshr2004/Sql/tree/master/1189-maximum-number-of-balloons) |
 ## Database
 |  |
 | ------- |
@@ -35,4 +36,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/lakshr2004/Sql/tree/master/0242-valid-anagram) |
+| [1189-maximum-number-of-balloons](https://github.com/lakshr2004/Sql/tree/master/1189-maximum-number-of-balloons) |
+## Counting
+|  |
+| ------- |
+| [1189-maximum-number-of-balloons](https://github.com/lakshr2004/Sql/tree/master/1189-maximum-number-of-balloons) |
 <!---LeetCode Topics End-->
