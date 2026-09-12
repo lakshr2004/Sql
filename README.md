@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/lakshr2004/Sql/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/lakshr2004/Sql/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/lakshr2004/Sql/tree/master/0409-longest-palindrome) |
+| [0424-longest-repeating-character-replacement](https://github.com/lakshr2004/Sql/tree/master/0424-longest-repeating-character-replacement) |
 | [0771-jewels-and-stones](https://github.com/lakshr2004/Sql/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/lakshr2004/Sql/tree/master/1189-maximum-number-of-balloons) |
 ## Database
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/lakshr2004/Sql/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/lakshr2004/Sql/tree/master/0409-longest-palindrome) |
+| [0424-longest-repeating-character-replacement](https://github.com/lakshr2004/Sql/tree/master/0424-longest-repeating-character-replacement) |
 | [0771-jewels-and-stones](https://github.com/lakshr2004/Sql/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/lakshr2004/Sql/tree/master/1189-maximum-number-of-balloons) |
 ## Counting
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/lakshr2004/Sql/tree/master/0209-minimum-size-subarray-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/lakshr2004/Sql/tree/master/0424-longest-repeating-character-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
