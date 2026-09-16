@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/lakshr2004/Sql/tree/master/0001-two-sum) |
+| [0141-linked-list-cycle](https://github.com/lakshr2004/Sql/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/lakshr2004/Sql/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/lakshr2004/Sql/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/lakshr2004/Sql/tree/master/0409-longest-palindrome) |
@@ -65,4 +66,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/lakshr2004/Sql/tree/master/0209-minimum-size-subarray-sum) |
+## Linked List
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/lakshr2004/Sql/tree/master/0141-linked-list-cycle) |
+## Two Pointers
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/lakshr2004/Sql/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/lakshr2004/Sql/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
