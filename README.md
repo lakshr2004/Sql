@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/lakshr2004/Sql/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/lakshr2004/Sql/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/lakshr2004/Sql/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/lakshr2004/Sql/tree/master/0424-longest-repeating-character-replacement) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/lakshr2004/Sql/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/lakshr2004/Sql/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/lakshr2004/Sql/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/lakshr2004/Sql/tree/master/0167-two-sum-ii-input-array-is-sorted) |
