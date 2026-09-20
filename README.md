@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/lakshr2004/Sql/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/lakshr2004/Sql/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/lakshr2004/Sql/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/lakshr2004/Sql/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/lakshr2004/Sql/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/lakshr2004/Sql/tree/master/0152-maximum-product-subarray) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/lakshr2004/Sql/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/lakshr2004/Sql/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/lakshr2004/Sql/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/lakshr2004/Sql/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/lakshr2004/Sql/tree/master/0141-linked-list-cycle) |
