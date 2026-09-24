@@ -1,24 +1,30 @@
 class Solution {
     public int maxNumberOfBalloons(String text) {
-        HashMap<Character, Integer> map1 = new HashMap<>();
-        HashMap<Character, Integer> map2 = new HashMap<>();
+        
+        String s = "balloon";
 
-        String word = "balloon";
+        HashMap<Character,Integer>mpp1 = new HashMap<>();
+        HashMap<Character,Integer>mpp2 = new HashMap<>();
 
-        for (int i = 0; i < word.length(); i++) {
-            char ch = word.charAt(i);
-            map1.put(ch, map1.getOrDefault(ch, 0) + 1);
-        }
-        for (int i = 0; i < text.length(); i++) {
+        for(int i = 0 ; i < text.length() ; i++){
             char ch = text.charAt(i);
-            map2.put(ch, map2.getOrDefault(ch, 0) + 1);
+            mpp1.put(ch,mpp1.getOrDefault(ch , 0) + 1);
         }
-        int result = Integer.MAX_VALUE;
-        for(char ch : map1.keySet()){
-            int count = map2.getOrDefault(ch, 0) / map1.get(ch);
-            result = Math.min(count,result);
-        }
-        return result;
 
-    }
+        for(int i = 0 ; i < s.length() ; i++){
+            char ch = s.charAt(i);
+            mpp2.put(ch,mpp2.getOrDefault(ch , 0) + 1);
+        }
+
+        int count = Integer.MAX_VALUE;
+
+        for(char ch : mpp2.keySet()) {
+            if(!mpp1.containsKey(ch)) {
+                return 0;
+            }
+            int current = mpp1.get(ch) / mpp2.get(ch);
+            count = Math.min(count, current);
+        }
+        return count;
+        }
 }
