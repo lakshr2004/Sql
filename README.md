@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/lakshr2004/Sql/tree/master/0217-contains-duplicate) |
 | [0287-find-the-duplicate-number](https://github.com/lakshr2004/Sql/tree/master/0287-find-the-duplicate-number) |
 | [0503-next-greater-element-ii](https://github.com/lakshr2004/Sql/tree/master/0503-next-greater-element-ii) |
+| [0704-binary-search](https://github.com/lakshr2004/Sql/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/lakshr2004/Sql/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/lakshr2004/Sql/tree/master/0739-daily-temperatures) |
 | [0918-maximum-sum-circular-subarray](https://github.com/lakshr2004/Sql/tree/master/0918-maximum-sum-circular-subarray) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/lakshr2004/Sql/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/lakshr2004/Sql/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/lakshr2004/Sql/tree/master/0287-find-the-duplicate-number) |
+| [0704-binary-search](https://github.com/lakshr2004/Sql/tree/master/0704-binary-search) |
 ## Sliding Window
 |  |
 | ------- |
