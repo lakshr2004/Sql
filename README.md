@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/lakshr2004/Sql/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/lakshr2004/Sql/tree/master/0217-contains-duplicate) |
 | [0287-find-the-duplicate-number](https://github.com/lakshr2004/Sql/tree/master/0287-find-the-duplicate-number) |
+| [0347-top-k-frequent-elements](https://github.com/lakshr2004/Sql/tree/master/0347-top-k-frequent-elements) |
 | [0503-next-greater-element-ii](https://github.com/lakshr2004/Sql/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/lakshr2004/Sql/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/lakshr2004/Sql/tree/master/0724-find-pivot-index) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/lakshr2004/Sql/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/lakshr2004/Sql/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/lakshr2004/Sql/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/lakshr2004/Sql/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/lakshr2004/Sql/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/lakshr2004/Sql/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/lakshr2004/Sql/tree/master/0409-longest-palindrome) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/lakshr2004/Sql/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/lakshr2004/Sql/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/lakshr2004/Sql/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/lakshr2004/Sql/tree/master/0347-top-k-frequent-elements) |
 ## String
 |  |
 | ------- |
@@ -83,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/lakshr2004/Sql/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/lakshr2004/Sql/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/lakshr2004/Sql/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/lakshr2004/Sql/tree/master/1189-maximum-number-of-balloons) |
@@ -155,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/lakshr2004/Sql/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/lakshr2004/Sql/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/lakshr2004/Sql/tree/master/0347-top-k-frequent-elements) |
 | [0918-maximum-sum-circular-subarray](https://github.com/lakshr2004/Sql/tree/master/0918-maximum-sum-circular-subarray) |
 ## Dynamic Programming
 |  |
@@ -211,8 +216,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/lakshr2004/Sql/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/lakshr2004/Sql/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/lakshr2004/Sql/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/lakshr2004/Sql/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/lakshr2004/Sql/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
