@@ -1,15 +1,14 @@
 class Solution {
     public void reverseString(char[] s) {
-        int left = 0;
-        int right = s.length -1;
-        char temp = 0;
 
-        while(left < right){
-            temp = s[left];
-            s[left] = s[right];
-            s[right] = temp;
-            left++;
-            right--;
+        Stack<Character> st = new Stack<>();
+
+        for(int i = 0 ; i < s.length ; i++){
+            st.push(s[i]);
+        }
+
+        for(int i = 0 ; i < s.length ; i++){
+            s[i] = st.pop();
         }
     }
 }
