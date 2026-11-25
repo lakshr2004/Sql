@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0986-interval-list-intersections](https://github.com/lakshr2004/Sql/tree/master/0986-interval-list-intersections) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/lakshr2004/Sql/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/lakshr2004/Sql/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1991-find-the-middle-index-in-array](https://github.com/lakshr2004/Sql/tree/master/1991-find-the-middle-index-in-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/lakshr2004/Sql/tree/master/0209-minimum-size-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/lakshr2004/Sql/tree/master/0724-find-pivot-index) |
+| [1991-find-the-middle-index-in-array](https://github.com/lakshr2004/Sql/tree/master/1991-find-the-middle-index-in-array) |
 ## Linked List
 |  |
 | ------- |
