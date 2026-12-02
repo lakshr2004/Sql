@@ -1,46 +1,32 @@
+import java.util.*;
+
 class Solution {
     public int[][] insert(int[][] intervals, int[] newInterval) {
 
+        // Step 1: Add all intervals into new array
         int newArr[][] = new int[intervals.length + 1][2];
 
-        int k = 0;
-        int i = 0;
-
-        // Step 1: Pehle newInterval ko correct position par insert karo
-        while(i < intervals.length && intervals[i][0] < newInterval[0]) {
-
-            newArr[k][0] = intervals[i][0];
-            newArr[k][1] = intervals[i][1];
-            k++;
-
-            i++;
+        for(int i = 0; i < intervals.length; i++) {
+            newArr[i][0] = intervals[i][0];
+            newArr[i][1] = intervals[i][1];
         }
 
-        // New interval insert
-        newArr[k][0] = newInterval[0];
-        newArr[k][1] = newInterval[1];
-        k++;
+        // Add new interval
+        newArr[intervals.length][0] = newInterval[0];
+        newArr[intervals.length][1] = newInterval[1];
 
-        // Baaki intervals insert karo
-        while(i < intervals.length) {
+        // Step 2: Sort intervals
+        Arrays.sort(newArr, (a, b) -> Integer.compare(a[0], b[0]));
 
-            newArr[k][0] = intervals[i][0];
-            newArr[k][1] = intervals[i][1];
-            k++;
-
-            i++;
-        }
-
-
-        // Step 2: Ab Merge Intervals wala logic
-        int result[][] = new int[k][2];
+        // Step 3: Merge intervals
+        int result[][] = new int[newArr.length][2];
 
         int start1 = newArr[0][0];
         int end1 = newArr[0][1];
 
         int j = 0;
 
-        for(i = 1; i < k; i++) {
+        for(int i = 1; i < newArr.length; i++) {
 
             int start2 = newArr[i][0];
             int end2 = newArr[i][1];
@@ -60,7 +46,7 @@ class Solution {
             }
         }
 
-        // Last interval
+        // Store last interval
         result[j][0] = start1;
         result[j][1] = end1;
         j++;
