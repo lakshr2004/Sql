@@ -1,47 +1,29 @@
 class Solution {
-
-    public long hours(int[] a, int n, int speed) {
-        long h = 0;
-
-        for(int i = 0; i < n; i++) {
-            h += a[i] / speed;
-
-            if(a[i] % speed != 0) {
-                h++;
+    public int minEatingSpeed(int[] piles, int h) {
+        int low = 1;
+        int high = piles[0];
+        for(int i = 1 ; i < piles.length  ; i++){
+            if(piles[i] > high){
+                high = piles[i];
             }
         }
 
-        return h;
-    }
+        int ans = 0;
+        while(low <= high){
+            int guess = (low + high) / 2;
+            long hours = 0;
+           
+            for(int i = 0 ; i < piles.length ; i++){
+                hours += ((long)piles[i] + guess - 1) / guess;
+            }
 
-    public int minEatingSpeed(int[] a, int guard) {
-
-        int n = a.length;
-
-        int low = 1;
-        int high = 0;
-
-        for(int x : a) {
-            high = Math.max(high, x);
-        }
-
-        int res = -1;
-
-        while(low <= high) {
-
-            int guess = low + (high - low) / 2;
-
-            long hour = hours(a, n, guess);
-
-            if(hour > guard) {
+            if(hours <= h){
+                ans = guess;
+                high = guess - 1;
+            }else{
                 low = guess + 1;
             }
-            else {
-                res = guess;
-                high = guess - 1;
-            }
         }
-
-        return res;
+        return ans;
     }
 }
